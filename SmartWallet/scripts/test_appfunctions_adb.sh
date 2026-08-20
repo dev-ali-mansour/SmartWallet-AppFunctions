@@ -5,7 +5,7 @@
 # ==============================================================================
 
 PACKAGE="dev.alimansour.smartwallet"
-FUNCTION_CLASS="dev.alimansour.smartwallet.functions.WalletAppFunctions"
+FUNCTION_CLASS="dev.alimansour.smartwallet.functions.service.WalletAppFunctionService"
 
 echo "=== 1. Listing Registered AppFunctions ==="
 adb shell cmd appfunctions list-functions --package "$PACKAGE"
