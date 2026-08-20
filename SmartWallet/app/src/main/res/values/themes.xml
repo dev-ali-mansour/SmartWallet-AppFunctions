@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.SmartWallet" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#121212</item>
+    </style>
+</resources>

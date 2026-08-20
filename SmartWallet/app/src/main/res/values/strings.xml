@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SmartWallet</string>
+    <string name="wallet_title">My Smart Wallet</string>
+    <string name="available_balance">Available Balance</string>
+    <string name="send_money">Send Money</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="agent_activity_feed">Agent Live Ingress Activity</string>
+    <string name="recipient_label">Recipient Name</string>
+    <string name="amount_label">Amount ($)</string>
+    <string name="transfer_button">Transfer Now</string>
+    <string name="confirm_title">Confirm Transfer</string>
+</resources>
