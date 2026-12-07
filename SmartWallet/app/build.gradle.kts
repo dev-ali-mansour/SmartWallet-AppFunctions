@@ -6,7 +6,11 @@ plugins {
 
 android {
     namespace = "dev.alimansour.smartwallet"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "dev.alimansour.smartwallet"
@@ -74,6 +78,3 @@ dependencies {
     androidTestImplementation(platform(libs.androidx.compose.bom))
 }
 
-ksp {
-    arg("appfunctions:aggregateAppFunctions", "true")
-}
