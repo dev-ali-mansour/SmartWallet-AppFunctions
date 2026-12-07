@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <AppFunctionAppMetadata xmlns:appfn="http://schemas.android.com/apk/androidx.appfunctions"
-    appfn:description="SmartWallet - On-Device AI Tool Provider for Balance and Transfers."
+    appfn:instructions="SmartWallet - On-Device AI Tool Provider for Balance and Transfers."
     appfn:displayDescription="@string/app_name" />
