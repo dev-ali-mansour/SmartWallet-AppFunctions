@@ -1,6 +1,7 @@
 package dev.alimansour.smartwallet.functions.service
 
-import androidx.appfunctions.AppFunction
+import androidx.annotation.RequiresApi
+import androidx.appfunctions.AppFunctionDeclaration
 import androidx.appfunctions.AppFunctionService
 import androidx.appfunctions.AppFunctionServiceEntryPoint
 import dev.alimansour.smartwallet.data.local.db.WalletDatabase
@@ -17,6 +18,7 @@ import dev.alimansour.smartwallet.functions.model.WalletBalanceResult
  * Entry point service declared for KSP code generation in androidx.appfunctions 1.0.0-alpha10.
  * KSP generates concrete WalletAppFunctionService.
  */
+@RequiresApi(36)
 @AppFunctionServiceEntryPoint(
     serviceName = "WalletAppFunctionService",
     appFunctionXmlFileName = "wallet_app_function_service",
@@ -35,7 +37,7 @@ abstract class AbstractWalletAppFunctionService : AppFunctionService() {
      *
      * @return Current available balance in USD.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun getWalletBalance(): WalletBalanceResult {
         val balance = getBalanceUseCase()
         return WalletBalanceResult(availableBalance = balance)
@@ -47,7 +49,7 @@ abstract class AbstractWalletAppFunctionService : AppFunctionService() {
      * @param params Recipient, amount, and idempotency key.
      * @return Execution receipt with transaction status.
      */
-    @AppFunction(isDescribedByKDoc = true)
+    @AppFunctionDeclaration(isDescribedByKDoc = true)
     suspend fun transferFunds(params: TransferFundsInput): TransferFundsResult {
         val command = TransferCommand(
             recipient = params.recipient,
