@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.12"
 appfunctions = "1.0.0-beta01"
 coroutines = "1.11.0"
