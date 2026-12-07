@@ -1,8 +1,8 @@
 # SmartWallet: Android AppFunctions in Action
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.4.10-blue.svg?logo=kotlin)](https://kotlinlang.org)
-[![Android Gradle Plugin](https://img.shields.io/badge/AGP-9.3.1-green.svg?logo=android)](https://developer.android.com/studio/releases/gradle-plugin)
-[![AppFunctions](https://img.shields.io/badge/androidx.appfunctions-1.0.0--alpha10-purple.svg)](https://developer.android.com/jetpack/androidx/releases/appfunctions)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0-blue.svg?logo=kotlin)](https://kotlinlang.org)
+[![Android Gradle Plugin](https://img.shields.io/badge/AGP-9.5.3-green.svg?logo=android)](https://developer.android.com/studio/releases/gradle-plugin)
+[![AppFunctions](https://img.shields.io/badge/androidx.appfunctions-1.0.0-purple.svg)](https://developer.android.com/jetpack/androidx/releases/appfunctions)
 [![Target SDK](https://img.shields.io/badge/Target_SDK-37_(Android_16)-orange.svg)](https://developer.android.com)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
